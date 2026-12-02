@@ -1,0 +1,28 @@
+# lysa — Python dependencies
+# Install with: pip3.11 install -r requirements.txt --break-system-packages
+
+# Apple MLX (Apple Silicon only)
+mlx>=0.16.0
+
+# Tokenizer
+tokenizers>=0.19.1
+
+# API
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# Auth
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# Data
+numpy>=1.26.4
+
+# Evaluation (optional — for evals/evaluate.py vs GPT-2)
+# transformers>=4.42.0
+# torch>=2.3.0
+
+# Utilities
+requests>=2.32.0
+defusedxml>=0.7.1
